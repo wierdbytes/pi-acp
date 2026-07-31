@@ -1,6 +1,6 @@
 {
   "name": "@wierdbytes/pi-acp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "ACP (Agent Client Protocol) adapter for the pi coding agent — bridges buzz-acp (JSON-RPC over stdio) to `pi --mode rpc`.",
   "type": "module",
   "bin": {
