@@ -31,6 +31,14 @@
     "agent"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wierdbytes/pi-acp.git"
+  },
+  "homepage": "https://github.com/wierdbytes/pi-acp#readme",
+  "bugs": {
+    "url": "https://github.com/wierdbytes/pi-acp/issues"
+  },
   "publishConfig": {
     "access": "public"
   },
