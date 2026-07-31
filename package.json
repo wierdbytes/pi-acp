@@ -1,0 +1,41 @@
+{
+  "name": "@wierdbytes/pi-acp",
+  "version": "0.1.0",
+  "description": "ACP (Agent Client Protocol) adapter for the pi coding agent — bridges buzz-acp (JSON-RPC over stdio) to `pi --mode rpc`.",
+  "type": "module",
+  "bin": {
+    "pi-acp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "launch": "bash scripts/launch.sh",
+    "smoke": "node scripts/smoke.mjs init",
+    "smoke:session": "node scripts/smoke.mjs session",
+    "smoke:prompt": "node scripts/smoke.mjs prompt",
+    "smoke:cancel": "node scripts/smoke.mjs cancel",
+    "smoke:model": "node scripts/smoke.mjs model"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "acp",
+    "agent-client-protocol",
+    "pi",
+    "buzz",
+    "agent"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
