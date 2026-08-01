@@ -16,6 +16,7 @@ import {
   chunkFromMessageUpdate,
   agentThoughtChunk,
   sessionInfoUpdate,
+  toolCallEnd,
   toolCallStart,
   toolCallUpdate,
 } from "./translate.js";
@@ -311,7 +312,7 @@ export class Session {
         const toolCallId = String(ev.toolCallId ?? "");
         this.activeTools.delete(toolCallId);
         this.sendUpdate(
-          toolCallUpdate(toolCallId, ev.isError ? "failed" : "completed"),
+          toolCallEnd(toolCallId, ev.isError === true, ev.result),
         );
         break;
       }
